@@ -1,0 +1,1 @@
+export const INTERNAL_ERROR_SERVER = 'Internal server error';
